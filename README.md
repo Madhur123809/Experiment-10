@@ -1,10 +1,12 @@
 # Experiment-10
 # Aim of Experiment: Study of Pandas library.
 # Theory:
-- Pandas is a powerful Python library used for data manipulation and analysis. It provides easy-to-use data structures like Series and DataFrame for handling
+- Pandas is a powerful Python library used for data manipulation and analysis.
+-  It provides easy-to-use data structures like Series and DataFrame for handling
   structured data.
 - A Series is a one-dimensional labeled array capable of holding data such as integers, floats, or strings.
-- A DataFrame is a two-dimensional data structure similar to a table with rows and columns. It is commonly used to store and analyze datasets.
+- A DataFrame is a two-dimensional data structure similar to a table with rows and columns. It is commonly
+-  used to store and analyze datasets.
 - Import pandas as pd → Used to import the Pandas library for data manipulation and analysis.
 ## Pandas allows users to perform many operations on datasets such as: 
 - pd.Series() → Used to create a Series, which stores one-dimensional labeled data.  
@@ -29,5 +31,6 @@ Pandas is used to organize, analyze, and summarize data using structures like Se
 - Data Cleaning and Preparation
 Pandas helps in handling missing values, filtering data, and modifying datasets before performing analysis.
 # Conclusion:
-Thus, the experiment successfully demonstrates the use of Pandas commands to create, access, modify, and analyze data using Series and DataFrame, helping in efficient data handling and basic data analysis.  
+Thus, the experiment successfully demonstrates the use of Pandas commands to create, access, modify, and analyze
+data using Series and DataFrame, helping in efficient data handling and basic data analysis.  
   
